@@ -1,0 +1,89 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  color: black;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.container--narrow {
+  max-width: 600px;
+  text-align: center;
+}
+
+.header {
+  padding: 16px 0;
+  border-bottom: 1px solid whitesmoke;
+  background: white;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  font-weight: 800;
+  font-size: 18px;
+  color: blue;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.nav a {
+  color: #48556b;
+  text-decoration: none;
+}
+
+.nav__cta {
+  padding: 7px 16px;
+  background: rgb(25, 25, 234);
+  color: white !important;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.hero {
+  padding: 64px 0;
+  background: #f8fafc;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+.hero p {
+  margin: 0 0 28px;
+  font-size: 16px;
+  color: #747a87;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #326dec;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+}
